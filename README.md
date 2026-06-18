@@ -1,5 +1,7 @@
 
 Hello, world. I am Thanh - a passionate security engineer, offensive security enthusiast, and always chasing the next exploit.
+
+I can build everything and destroy everything!
 <!--
 **vnth4nhnt/vnth4nhnt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
